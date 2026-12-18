@@ -32,3 +32,8 @@ style = "Italic"
 [font.bold_italic]
 family = "JetBrainsMono Nerd Font Mono"
 style = "Bold Italic"
+
+[[keyboard.bindings]]
+key = "Space"
+mods = "Control|Shift"
+action = "None"
