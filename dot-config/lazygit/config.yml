@@ -3,6 +3,9 @@ git:
     - colorArg: always
       command: delta --dark --paging=never
 
+update:
+  method: never
+
 customCommands:
   - key: "U"
     description: "Restack onto rewritten branch"
